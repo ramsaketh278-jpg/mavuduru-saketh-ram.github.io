@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/sitemap.xml
