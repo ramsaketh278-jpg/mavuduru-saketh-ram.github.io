@@ -1,976 +1,982 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Mavuduru Saketh Ram | Data Science Student & Developer</title>
+<title>Mavuduru Saketh Ram | Data Science Student & Developer</title>
 
-  <meta name="description"
-        content="Official portfolio of Mavuduru Saketh Ram, B.Sc. Data Science student, Python developer, and aspiring Data Scientist from Hyderabad, India.">
-  <meta name="author" content="Mavuduru Saketh Ram">
-  <meta name="robots" content="index, follow">
-  <meta name="googlebot" content="index, follow">
+<meta name="description" content="Official portfolio of Mavuduru Saketh Ram, B.Sc. Data Science student, Python developer and aspiring Data Scientist from Hyderabad, India.">
+<meta name="author" content="Mavuduru Saketh Ram">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#080b12">
 
-  <link rel="canonical"
-        href="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/">
+<link rel="canonical" href="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/">
 
-  <meta name="theme-color" content="#080b12">
+<meta property="og:title" content="Mavuduru Saketh Ram | Portfolio">
+<meta property="og:description" content="Explore my Data Science journey, projects and skills.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/">
+<meta property="og:image" content="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/profile.jpg">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Mavuduru Saketh Ram | Portfolio">
-  <meta property="og:description"
-        content="Data Science student, Python developer and aspiring Data Scientist. Explore my projects, skills and journey.">
-  <meta property="og:type" content="website">
-  <meta property="og:url"
-        content="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Person Schema for Google -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Mavuduru Saketh Ram",
-    "url": "https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/",
-    "jobTitle": "Aspiring Data Scientist",
-    "description": "B.Sc. Data Science student, Python developer and aspiring Data Scientist.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Hyderabad",
-      "addressRegion": "Telangana",
-      "addressCountry": "IN"
-    },
-    "alumniOf": {
-      "@type": "EducationalOrganization",
-      "name": "Sai Sudhir Degree and PG College"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/mavuduru-sakethram-07949333a/",
-      "https://github.com/ramsaketh278-jpg"
-    ]
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mavuduru Saketh Ram",
+  "url": "https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/",
+  "image": "https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/profile.jpg",
+  "jobTitle": "Aspiring Data Scientist",
+  "description": "B.Sc. Data Science student and Python developer.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hyderabad",
+    "addressRegion": "Telangana",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "EducationalOrganization",
+    "name": "Sai Sudhir Degree and PG College"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/in/mavuduru-sakethram-07949333a/",
+    "https://github.com/ramsaketh278-jpg"
+  ]
+}
+</script>
+
+<style>
+:root {
+  --bg: #080b12;
+  --bg2: #0d111b;
+  --card: #111722;
+  --text: #f2f5f9;
+  --muted: #9ba8b8;
+  --accent: #65e0c1;
+  --accent2: #7c9cff;
+  --border: rgba(255,255,255,.09);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(101,224,193,.09), transparent 30%),
+    radial-gradient(circle at 85% 35%, rgba(124,156,255,.08), transparent 30%);
+}
+
+/* Navigation */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(8,11,18,.88);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* Hero */
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 90px 0;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.profile-photo {
+  width: 190px;
+  height: 190px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 35px rgba(101,224,193,.22);
+  margin-bottom: 30px;
+  transition: transform .4s, box-shadow .4s;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 55px rgba(101,224,193,.4);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,.03);
+  padding: 9px 15px;
+  border-radius: 50px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  box-shadow: 0 0 12px var(--accent);
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(40px, 7vw, 82px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-description {
+  color: var(--muted);
+  font-size: 17px;
+  max-width: 650px;
+  margin-bottom: 35px;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: .25s;
+}
+
+.btn-primary {
+  color: #06120f;
+  background: var(--accent);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(101,224,193,.2);
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.btn-outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Sections */
+
+section {
+  padding: 90px 0;
+}
+
+.section-label {
+  color: var(--accent);
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 4vw, 48px);
+  margin-bottom: 18px;
+}
+
+.section-description {
+  color: var(--muted);
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+/* Cards */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 25px;
+}
+
+.about-card,
+.info-card,
+.project-card,
+.skill-card,
+.education-card {
+  background: rgba(17,23,34,.8);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  transition: .3s;
+}
+
+.about-card:hover,
+.info-card:hover,
+.project-card:hover,
+.skill-card:hover,
+.education-card:hover {
+  border-color: rgba(101,224,193,.4);
+  transform: translateY(-4px);
+}
+
+.about-card p {
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.info-card h3 {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.info-item {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-item strong {
+  color: var(--text);
+}
+
+/* Skills */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-card h3 {
+  margin-bottom: 20px;
+  font-size: 17px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.tag {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: rgba(101,224,193,.07);
+  border: 1px solid rgba(101,224,193,.15);
+  color: var(--accent);
+  font-size: 12px;
+}
+
+/* Projects */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-number {
+  color: var(--accent);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  font-size: 22px;
+  margin-bottom: 13px;
+}
+
+.project-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 22px;
+  flex-grow: 1;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.project-tech span {
+  font-size: 11px;
+  color: #cbd5e1;
+  background: rgba(255,255,255,.05);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+.project-link {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+/* Education */
+
+.education-card {
+  border-left: 3px solid var(--accent);
+}
+
+.education-date {
+  color: var(--accent);
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.education-card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.education-card p {
+  color: var(--muted);
+}
+
+/* Journey */
+
+.journey-card {
+  background: linear-gradient(120deg,
+    rgba(101,224,193,.07),
+    rgba(124,156,255,.05));
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 35px;
+}
+
+.journey-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+
+.journey-card p {
+  color: var(--muted);
+  max-width: 750px;
+}
+
+.motto {
+  margin-top: 24px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 20px;
+}
+
+/* Contact */
+
+.contact-box {
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: rgba(17,23,34,.75);
+  padding: 55px 25px;
+}
+
+.contact-box h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 5vw, 45px);
+  margin-bottom: 15px;
+}
+
+.contact-box p {
+  color: var(--muted);
+  max-width: 550px;
+  margin: 0 auto 28px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+/* Footer */
+
+footer {
+  padding: 30px 0;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Animations */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+
+@media(max-width:850px) {
+  .about-grid,
+  .skills-grid {
+    grid-template-columns: 1fr;
   }
-  </script>
 
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
-    :root {
-      --bg: #080b12;
-      --bg2: #0d111b;
-      --card: #111722;
-      --text: #f2f5f9;
-      --muted: #9ba8b8;
-      --accent: #65e0c1;
-      --accent2: #7c9cff;
-      --border: rgba(255,255,255,.09);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      color: var(--text);
-      background: var(--bg);
-      line-height: 1.7;
-      overflow-x: hidden;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(1100px, 90%);
-      margin: auto;
-    }
-
-    /* Background */
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: -1;
-      background:
-        radial-gradient(circle at 15% 10%, rgba(101,224,193,.09), transparent 30%),
-        radial-gradient(circle at 85% 35%, rgba(124,156,255,.08), transparent 30%);
-    }
-
-    /* Navbar */
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(8,11,18,.85);
-      backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    nav {
-      min-height: 75px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 25px;
-    }
-
-    .logo {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 21px;
-      font-weight: 700;
-      letter-spacing: -1px;
-    }
-
-    .logo span {
-      color: var(--accent);
-    }
-
-    .nav-links {
-      display: flex;
-      list-style: none;
-      gap: 26px;
-      align-items: center;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      font-size: 13px;
-      transition: .3s;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-    }
-
-    /* Hero */
-
-    .hero {
-      min-height: 85vh;
-      display: flex;
-      align-items: center;
-      padding: 90px 0;
-    }
-
-    .hero-content {
-      max-width: 850px;
-    }
-
-    .status {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      border: 1px solid var(--border);
-      background: rgba(255,255,255,.03);
-      padding: 9px 15px;
-      border-radius: 50px;
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 28px;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      background: var(--accent);
-      border-radius: 50%;
-      box-shadow: 0 0 12px var(--accent);
-    }
-
-    .hero h1 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(40px, 7vw, 82px);
-      line-height: 1.08;
-      letter-spacing: -4px;
-      margin-bottom: 25px;
-    }
-
-    .gradient-text {
-      background: linear-gradient(90deg, var(--accent), var(--accent2));
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero-description {
-      color: var(--muted);
-      font-size: 17px;
-      max-width: 650px;
-      margin-bottom: 35px;
-    }
-
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      padding: 13px 22px;
-      border-radius: 9px;
-      font-size: 14px;
-      font-weight: 600;
-      transition: .25s;
-    }
-
-    .btn-primary {
-      color: #06120f;
-      background: var(--accent);
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 30px rgba(101,224,193,.2);
-    }
-
-    .btn-outline {
-      border: 1px solid var(--border);
-      color: var(--text);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    /* Section */
-
-    section {
-      padding: 90px 0;
-    }
-
-    .section-label {
-      color: var(--accent);
-      font-size: 12px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      margin-bottom: 12px;
-      font-weight: 700;
-    }
-
-    .section-title {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(30px, 4vw, 48px);
-      letter-spacing: -1.8px;
-      margin-bottom: 18px;
-    }
-
-    .section-description {
-      color: var(--muted);
-      max-width: 650px;
-      margin-bottom: 40px;
-    }
-
-    /* About */
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 25px;
-    }
-
-    .about-card,
-    .info-card,
-    .project-card,
-    .skill-card,
-    .education-card {
-      background: rgba(17,23,34,.8);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px;
-      transition: .3s;
-    }
-
-    .about-card:hover,
-    .info-card:hover,
-    .project-card:hover,
-    .skill-card:hover,
-    .education-card:hover {
-      border-color: rgba(101,224,193,.4);
-      transform: translateY(-4px);
-    }
-
-    .about-card p {
-      color: var(--muted);
-      margin-top: 12px;
-    }
-
-    .info-card h3 {
-      font-size: 15px;
-      margin-bottom: 16px;
-    }
-
-    .info-item {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .info-item:last-child {
-      border-bottom: none;
-    }
-
-    .info-item strong {
-      color: var(--text);
-    }
-
-    /* Skills */
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .skill-card h3 {
-      margin-bottom: 20px;
-      font-size: 17px;
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-    }
-
-    .tag {
-      padding: 8px 12px;
-      border-radius: 8px;
-      background: rgba(101,224,193,.07);
-      border: 1px solid rgba(101,224,193,.15);
-      color: var(--accent);
-      font-size: 12px;
-    }
-
-    /* Projects */
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 22px;
-    }
-
-    .project-card {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .project-number {
-      color: var(--accent);
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 14px;
-      margin-bottom: 20px;
-    }
-
-    .project-card h3 {
-      font-size: 22px;
-      margin-bottom: 13px;
-    }
-
-    .project-card p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 22px;
-      flex-grow: 1;
-    }
-
-    .project-tech {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 22px;
-    }
-
-    .project-tech span {
-      font-size: 11px;
-      color: #cbd5e1;
-      background: rgba(255,255,255,.05);
-      padding: 6px 10px;
-      border-radius: 6px;
-    }
-
-    .project-link {
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .project-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Education */
-
-    .education-card {
-      position: relative;
-      border-left: 3px solid var(--accent);
-    }
-
-    .education-date {
-      color: var(--accent);
-      font-size: 12px;
-      margin-bottom: 12px;
-    }
-
-    .education-card h3 {
-      font-size: 22px;
-      margin-bottom: 8px;
-    }
-
-    .education-card p {
-      color: var(--muted);
-    }
-
-    /* Journey */
-
-    .journey-card {
-      background: linear-gradient(120deg,
-        rgba(101,224,193,.07),
-        rgba(124,156,255,.05));
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 35px;
-    }
-
-    .journey-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: 26px;
-      margin-bottom: 14px;
-    }
-
-    .journey-card p {
-      color: var(--muted);
-      max-width: 750px;
-    }
-
-    .motto {
-      margin-top: 24px;
-      color: var(--accent);
-      font-weight: 700;
-      font-size: 20px;
-    }
-
-    /* Contact */
-
-    .contact-box {
-      text-align: center;
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      background: rgba(17,23,34,.75);
-      padding: 55px 25px;
-    }
-
-    .contact-box h2 {
-      font-family: 'Space Grotesk', sans-serif;
-      font-size: clamp(30px, 5vw, 45px);
-      margin-bottom: 15px;
-    }
-
-    .contact-box p {
-      color: var(--muted);
-      max-width: 550px;
-      margin: 0 auto 28px;
-    }
-
-    .social-links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 30px;
-    }
-
-    /* Footer */
-
-    footer {
-      padding: 30px 0;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--muted);
-      font-size: 12px;
-    }
-
-    /* Reveal animations */
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(25px);
-      transition: opacity .7s ease, transform .7s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* Responsive */
-
-    @media (max-width: 850px) {
-      .about-grid,
-      .skills-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero h1 {
-        letter-spacing: -2px;
-      }
-    }
-
-    @media (max-width: 650px) {
-      nav {
-        flex-direction: column;
-        padding: 15px 0;
-      }
-
-      .nav-links {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-      }
-
-      .nav-links a {
-        font-size: 12px;
-      }
-
-      .hero {
-        min-height: auto;
-        padding: 100px 0 70px;
-      }
-
-      .hero-description {
-        font-size: 15px;
-      }
-
-      section {
-        padding: 65px 0;
-      }
-
-      .projects-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .about-card,
-      .info-card,
-      .project-card,
-      .skill-card,
-      .education-card {
-        padding: 22px;
-      }
-
-      .contact-box {
-        padding: 35px 20px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      *, *::before, *::after {
-        animation-duration: .01ms !important;
-        transition-duration: .01ms !important;
-      }
-    }
-  </style>
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+}
+
+@media(max-width:650px) {
+  nav {
+    flex-direction: column;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 75px 0;
+  }
+
+  .profile-photo {
+    width: 155px;
+    height: 155px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 65px 0;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card,
+  .info-card,
+  .project-card,
+  .skill-card,
+  .education-card {
+    padding: 22px;
+  }
+
+  .contact-box {
+    padding: 35px 20px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
 </head>
 
 <body>
 
-  <!-- Navigation -->
-  <header>
-    <nav class="container">
-      <a href="#home" class="logo">Saketh<span>.</span></a>
-
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- Hero -->
-  <main>
-
-    <section class="hero container" id="home">
-      <div class="hero-content reveal">
-
-        <div class="status">
-          <span class="status-dot"></span>
-          Student • Developer • Future Data Scientist
-        </div>
-
-        <h1>
-          Hi, I'm<br>
-          <span class="gradient-text">Mavuduru Saketh Ram.</span>
-        </h1>
-
-        <p class="hero-description">
-          A B.Sc. Data Science student passionate about Python,
-          data analytics, machine learning and building real-world
-          technology projects. Learning today, building for tomorrow.
-        </p>
-
-        <div class="buttons">
-          <a href="#projects" class="btn btn-primary">Explore My Projects ↗</a>
-          <a href="#contact" class="btn btn-outline">Connect With Me</a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about">
-      <div class="container reveal">
-
-        <div class="section-label">01 / About Me</div>
-        <h2 class="section-title">Who I Am</h2>
-
-        <p class="section-description">
-          My journey, interests and the things I am working towards.
-        </p>
-
-        <div class="about-grid">
-
-          <div class="about-card">
-            <h3>My Story</h3>
-
-            <p>
-              I am Mavuduru Saketh Ram, a third-year B.Sc. Data Science
-              student at Sai Sudhir Degree and PG College.
-            </p>
-
-            <p>
-              I am interested in data science, programming, data analysis,
-              machine learning and software development. I enjoy learning
-              new technologies and applying them through practical projects.
-            </p>
-
-            <p>
-              My goal is to develop strong technical skills, create useful
-              solutions and grow into a professional in the technology field.
-            </p>
-          </div>
-
-          <div class="info-card">
-            <h3>Quick Information</h3>
-
-            <div class="info-item">
-              <strong>Name:</strong> Mavuduru Saketh Ram
-            </div>
-
-            <div class="info-item">
-              <strong>Degree:</strong> B.Sc. Data Science
-            </div>
-
-            <div class="info-item">
-              <strong>Current Year:</strong> Third Year
-            </div>
-
-            <div class="info-item">
-              <strong>Expected Graduation:</strong> 2027
-            </div>
-
-            <div class="info-item">
-              <strong>Location:</strong> Hyderabad, India
-            </div>
-
-            <div class="info-item">
-              <strong>Career Goal:</strong> Data Scientist
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills">
-      <div class="container reveal">
-
-        <div class="section-label">02 / Skills</div>
-        <h2 class="section-title">My Technical Skills</h2>
-
-        <p class="section-description">
-          Technologies and subjects I am learning and working with.
-        </p>
-
-        <div class="skills-grid">
-
-          <div class="skill-card">
-            <h3>Programming</h3>
-            <div class="skill-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Java</span>
-              <span class="tag">SQL</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <h3>Data Science</h3>
-            <div class="skill-tags">
-              <span class="tag">Data Analysis</span>
-              <span class="tag">Pandas</span>
-              <span class="tag">Machine Learning</span>
-              <span class="tag">Scikit-learn</span>
-              <span class="tag">Statistics</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <h3>Tools & Technologies</h3>
-            <div class="skill-tags">
-              <span class="tag">Flask</span>
-              <span class="tag">SQLite</span>
-              <span class="tag">Git</span>
-              <span class="tag">GitHub</span>
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects">
-      <div class="container reveal">
-
-        <div class="section-label">03 / Projects</div>
-        <h2 class="section-title">Things I've Built</h2>
-
-        <p class="section-description">
-          Practical projects where I apply programming, data analysis
-          and machine learning concepts.
-        </p>
-
-        <div class="projects-grid">
-
-          <!-- Project 1 -->
-          <article class="project-card">
-
-            <div class="project-number">PROJECT 01</div>
-
-            <h3>Smart Bank Management System</h3>
-
-            <p>
-              A web-based banking management project developed using Python
-              and Flask. It includes database integration and banking
-              management features, along with data analysis and machine
-              learning concepts for customer segmentation and anomaly detection.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Flask</span>
-              <span>SQLite</span>
-              <span>Pandas</span>
-              <span>Machine Learning</span>
-            </div>
-
-            <a class="project-link"
-               href="https://github.com/ramsaketh278-jpg/smart-bank-management-system"
-               target="_blank"
-               rel="noopener noreferrer">
-              View Project on GitHub ↗
-            </a>
-
-          </article>
+<header>
+  <nav class="container">
+    <a href="#home" class="logo">Saketh<span>.</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero container" id="home">
+  <div class="hero-content reveal">
+
+    <img
+      src="profile.jpg"
+      alt="Mavuduru Saketh Ram"
+      class="profile-photo"
+      width="190"
+      height="190"
+      fetchpriority="high"
+    >
+
+    <div class="status">
+      <span class="status-dot"></span>
+      Student • Developer • Future Data Scientist
+    </div>
+
+    <h1>
+      Hi, I'm<br>
+      <span class="gradient-text">Mavuduru Saketh Ram.</span>
+    </h1>
+
+    <p class="hero-description">
+      A B.Sc. Data Science student passionate about Python,
+      data analytics, machine learning and building real-world
+      technology projects. Learning today, building for tomorrow.
+    </p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn btn-primary">Explore My Projects ↗</a>
+      <a href="#contact" class="btn btn-outline">Connect With Me</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container reveal">
+
+  <div class="section-label">01 / About Me</div>
+  <h2 class="section-title">Who I Am</h2>
+
+  <p class="section-description">
+    My journey, interests and the things I am working towards.
+  </p>
+
+  <div class="about-grid">
+
+    <div class="about-card">
+      <h3>My Story</h3>
 
-          <!-- Project 2 -->
-          <article class="project-card">
-
-            <div class="project-number">PROJECT 02</div>
-
-            <h3>Credit Card Fraud Detection</h3>
-
-            <p>
-              A machine learning project designed to analyze credit card
-              transaction data and identify potentially fraudulent
-              transactions using data preprocessing and classification
-              techniques.
-            </p>
-
-            <div class="project-tech">
-              <span>Python</span>
-              <span>Data Science</span>
-              <span>Machine Learning</span>
-              <span>Data Analysis</span>
-              <span>Classification</span>
-            </div>
-
-            <a class="project-link"
-               href="https://github.com/ramsaketh278-jpg"
-               target="_blank"
-               rel="noopener noreferrer">
-              Explore My GitHub ↗
-            </a>
-
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section id="education">
-      <div class="container reveal">
-
-        <div class="section-label">04 / Education</div>
-        <h2 class="section-title">Academic Journey</h2>
-
-        <div class="education-card">
-
-          <div class="education-date">2024 – 2027 (Expected)</div>
-
-          <h3>Bachelor of Science — Data Science</h3>
-
-          <p>
-            Sai Sudhir Degree and PG College
-          </p>
-
-          <p>
-            Currently pursuing my undergraduate degree with a focus
-            on data science, programming, statistics and analytical thinking.
-          </p>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Journey -->
-    <section id="journey">
-      <div class="container reveal">
-
-        <div class="section-label">05 / My Mindset</div>
-        <h2 class="section-title">My Journey</h2>
-
-        <div class="journey-card">
-
-          <h3>Learning. Building. Growing.</h3>
-
-          <p>
-            Every project is an opportunity to learn something new.
-            Every challenge is an opportunity to improve. I believe
-            success comes from consistency, dedication, curiosity
-            and the courage to keep moving forward.
-          </p>
-
-          <div class="motto">
-            "Never Give Up."
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-      <div class="container reveal">
-
-        <div class="contact-box">
-
-          <div class="section-label">06 / Contact</div>
-
-          <h2>Let's Connect.</h2>
-
-          <p>
-            I am always interested in learning, connecting with people,
-            exploring opportunities and discussing technology, data science
-            and projects.
-          </p>
-
-          <div class="buttons" style="justify-content:center;">
-            <a class="btn btn-primary"
-               href="https://www.linkedin.com/in/mavuduru-sakethram-07949333a/"
-               target="_blank"
-               rel="noopener noreferrer">
-              LinkedIn ↗
-            </a>
-
-            <a class="btn btn-outline"
-               href="https://github.com/ramsaketh278-jpg"
-               target="_blank"
-               rel="noopener noreferrer">
-              GitHub ↗
-            </a>
-          </div>
-
-          <div class="social-links">
-            <a class="btn btn-outline"
-               href="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/"
-               target="_blank"
-               rel="noopener noreferrer">
-              Personal Website
-            </a>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer>
-    <div class="container">
       <p>
-        © <span id="year"></span> Mavuduru Saketh Ram.
-        Built with passion, learning and consistency.
+        I am Mavuduru Saketh Ram, a third-year B.Sc. Data Science
+        student at Sai Sudhir Degree and PG College.
       </p>
-      <p style="margin-top:8px;">
-        Never Give Up 🚀
+
+      <p>
+        I am interested in data science, programming, data analysis,
+        machine learning and software development. I enjoy learning
+        new technologies and applying them through practical projects.
+      </p>
+
+      <p>
+        My goal is to develop strong technical skills, create useful
+        solutions and grow into a professional in the technology field.
       </p>
     </div>
-  </footer>
 
-  <!-- Animations -->
-  <script>
-    // Automatic year
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+    <div class="info-card">
+      <h3>Quick Information</h3>
 
-    // Reveal animation
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        threshold: 0.12
+      <div class="info-item"><strong>Name:</strong> Mavuduru Saketh Ram</div>
+      <div class="info-item"><strong>Degree:</strong> B.Sc. Data Science</div>
+      <div class="info-item"><strong>Current Year:</strong> Third Year</div>
+      <div class="info-item"><strong>Graduation:</strong> Expected 2027</div>
+      <div class="info-item"><strong>Location:</strong> Hyderabad, India</div>
+      <div class="info-item"><strong>Career Goal:</strong> Data Scientist</div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<div class="container reveal">
+
+  <div class="section-label">02 / Skills</div>
+  <h2 class="section-title">My Technical Skills</h2>
+
+  <p class="section-description">
+    Technologies and subjects I am learning and working with.
+  </p>
+
+  <div class="skills-grid">
+
+    <div class="skill-card">
+      <h3>Programming</h3>
+      <div class="skill-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">SQL</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>Data Science</h3>
+      <div class="skill-tags">
+        <span class="tag">Data Analysis</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Scikit-learn</span>
+        <span class="tag">Statistics</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <h3>Tools & Technologies</h3>
+      <div class="skill-tags">
+        <span class="tag">Flask</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">Git</span>
+        <span class="tag">GitHub</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container reveal">
+
+  <div class="section-label">03 / Projects</div>
+  <h2 class="section-title">Things I've Built</h2>
+
+  <p class="section-description">
+    Practical projects where I apply programming, data analysis
+    and machine learning concepts.
+  </p>
+
+  <div class="projects-grid">
+
+    <article class="project-card">
+      <div class="project-number">PROJECT 01</div>
+
+      <h3>Smart Bank Management System</h3>
+
+      <p>
+        A web-based banking management project developed using Python
+        and Flask. It includes database integration and banking
+        management features, along with data analysis and machine
+        learning concepts for customer segmentation and anomaly detection.
+      </p>
+
+      <div class="project-tech">
+        <span>Python</span>
+        <span>Flask</span>
+        <span>SQLite</span>
+        <span>Pandas</span>
+        <span>Machine Learning</span>
+      </div>
+
+      <a class="project-link"
+         href="https://github.com/ramsaketh278-jpg/smart-bank-management-system"
+         target="_blank"
+         rel="noopener noreferrer">
+        View Project on GitHub ↗
+      </a>
+    </article>
+
+    <article class="project-card">
+      <div class="project-number">PROJECT 02</div>
+
+      <h3>Credit Card Fraud Detection</h3>
+
+      <p>
+        A machine learning project designed to analyze credit card
+        transaction data and identify potentially fraudulent
+        transactions using data preprocessing and classification
+        techniques.
+      </p>
+
+      <div class="project-tech">
+        <span>Python</span>
+        <span>Data Science</span>
+        <span>Machine Learning</span>
+        <span>Data Analysis</span>
+        <span>Classification</span>
+      </div>
+
+      <a class="project-link"
+         href="https://github.com/ramsaketh278-jpg"
+         target="_blank"
+         rel="noopener noreferrer">
+        Explore My GitHub ↗
+      </a>
+    </article>
+
+  </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+<div class="container reveal">
+
+  <div class="section-label">04 / Education</div>
+  <h2 class="section-title">Academic Journey</h2>
+
+  <div class="education-card">
+
+    <div class="education-date">2024 – 2027 (Expected)</div>
+
+    <h3>Bachelor of Science — Data Science</h3>
+
+    <p>Sai Sudhir Degree and PG College</p>
+
+    <p>
+      Currently pursuing my undergraduate degree with a focus
+      on data science, programming, statistics and analytical thinking.
+    </p>
+
+  </div>
+</div>
+</section>
+
+<!-- JOURNEY -->
+
+<section id="journey">
+<div class="container reveal">
+
+  <div class="section-label">05 / My Mindset</div>
+  <h2 class="section-title">My Journey</h2>
+
+  <div class="journey-card">
+
+    <h3>Learning. Building. Growing.</h3>
+
+    <p>
+      Every project is an opportunity to learn something new.
+      Every challenge is an opportunity to improve. I believe
+      success comes from consistency, dedication, curiosity
+      and the courage to keep moving forward.
+    </p>
+
+    <div class="motto">"Never Give Up."</div>
+
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container reveal">
+
+  <div class="contact-box">
+
+    <div class="section-label">06 / Contact</div>
+
+    <h2>Let's Connect.</h2>
+
+    <p>
+      I am always interested in learning, connecting with people,
+      exploring opportunities and discussing technology, data science
+      and projects.
+    </p>
+
+    <div class="buttons" style="justify-content:center;">
+
+      <a class="btn btn-primary"
+         href="https://www.linkedin.com/in/mavuduru-sakethram-07949333a/"
+         target="_blank"
+         rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+
+      <a class="btn btn-outline"
+         href="https://github.com/ramsaketh278-jpg"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+    </div>
+
+    <div class="social-links">
+      <a class="btn btn-outline"
+         href="https://ramsaketh278-jpg.github.io/mavuduru-saketh-ram.github.io/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Personal Website
+      </a>
+    </div>
+
+  </div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+  <p>
+    © <span id="year"></span> Mavuduru Saketh Ram.
+    Built with passion, learning and consistency.
+  </p>
+
+  <p style="margin-top:8px;">
+    Never Give Up 🚀
+  </p>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
       }
-    );
-
-    document.querySelectorAll(".reveal").forEach((element) => {
-      observer.observe(element);
     });
-  </script>
+  },
+  { threshold: 0.12 }
+);
+
+document.querySelectorAll(".reveal").forEach((element) => {
+  observer.observe(element);
+});
+</script>
 
 </body>
 </html>
